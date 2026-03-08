@@ -65,7 +65,7 @@ Find me at LinkedIn for more details about who I am 😄
   <img src="./assets/portfolio.gif" width="30%" />
 </a>
 
-
+<!--
 
 ---
 
@@ -79,7 +79,7 @@ Find me at LinkedIn for more details about who I am 😄
 
 
 
-<!--
+
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sh4dowkey&layout=compact&theme=tokyonight)
 
 
