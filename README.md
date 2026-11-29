@@ -1,4 +1,4 @@
-<h1 align="left">Hi there 👋👾</h1>
+<h1 align="left">Hi there 👋</h1>
 
 <p align="left">
   <img src="./assets/bg.gif" width="50%" />
@@ -85,6 +85,3 @@ Find me on LinkedIn for more details about who I am 😄
 <a href="https://anant-pandey.vercel.app/">
   <img src="./assets/portfolio.gif" width="30%" />
 </a>
-
-> [!TIP]
-> **Explore my full portfolio & interactive builds:** [**anant-pandey.vercel.app ↗**](https://anant-pandey.vercel.app/)
