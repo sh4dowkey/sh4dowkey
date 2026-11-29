@@ -84,11 +84,5 @@ Find me on LinkedIn for more details about who I am 😄
 ### 🖥️ Portfolio
 
 <a href="https://anant-pandey.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=38BDF8&vCenter=true&width=460&height=32&lines=%24+open+https%3A%2F%2Fanant-pandey.vercel.app%2F;Explore+projects%2C+architecture+%26+builds+-%3E" alt="Portfolio Terminal Link" />
+  <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fanant-pandey.vercel.app%2F?w=800&h=450" width="65%" alt="Portfolio Live Preview" />
 </a>
-
-<p align="left">
-  <a href="https://anant-pandey.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Live_Portfolio-anant--pandey.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
-  </a>
-</p>
