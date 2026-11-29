@@ -81,12 +81,19 @@ Find me on LinkedIn for more details about who I am 😄
 ---
 ### 🖥️ Portfolio
 
-<a href="https://anant-pandey.vercel.app" target="_blank">
-  <img src="./assets/portfolio-preview.png" width="65%" alt="Portfolio Preview" />
-</a>
-
-<p align="left">
-  <a href="https://anant-pandey.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Live_Portfolio-anant-pandey.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
-  </a>
-</p>
+<table>anant-pandey.vercel.app
+  <tr>
+    <td width="45%">
+      <a href="https://anant-pandey.vercel.app" target="_blank">
+        <img src="./assets/portfolio-preview.png" width="100%" alt="Portfolio Preview" />
+      </a>
+    </td>
+    <td width="55%">
+      <b>Interactive Developer & Systems Portfolio</b><br/>
+      Built with Next.js — showcasing projects across backend engineering, automation, AI/ML, and infrastructure.<br/><br/>
+      <a href="https://anant-pandey.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Site" />
+      </a>
+    </td>
+  </tr>
+</table>
