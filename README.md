@@ -80,6 +80,11 @@ Find me on LinkedIn for more details about who I am 😄
 
 ---
 
+### 🖥️ My Portfolio
+
+<a href="https://anant-pandey.vercel.app/">
+  <img src="./assets/portfolio.gif" width="30%" />
+</a>
 
 > [!TIP]
 > **Explore my full portfolio & interactive builds:** [**anant-pandey.vercel.app ↗**](https://anant-pandey.vercel.app/)
