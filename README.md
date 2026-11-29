@@ -79,9 +79,14 @@ Find me on LinkedIn for more details about who I am 😄
 </p>
 
 ---
+### 🖥️ Portfolio
 
-### 🖥️ My Portfolio
-
-<a href="https://anantsec.netlify.app">
-  <img src="./assets/portfolio.gif" width="30%" />
+<a href="https://anantsec.vercel.app" target="_blank">
+  <img src="./assets/portfolio-preview.png" width="65%" alt="Portfolio Preview" />
 </a>
+
+<p align="left">
+  <a href="https://anantsec.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-anantsec.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+  </a>
+</p>
