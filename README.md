@@ -81,8 +81,27 @@ Find me on LinkedIn for more details about who I am 😄
 ---
 
 
-### 🖥️ Portfolio
+### 🖥️ Portfolio & Quick Links
 
-<a href="https://anant-pandey.vercel.app/" target="_blank">
-  <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fanant-pandey.vercel.app%2F?w=800&h=450" width="65%" alt="Portfolio Live Preview" />
-</a>
+<table>
+  <tr>
+    <td width="50%">
+      <b>🌐 <a href="https://anant-pandey.vercel.app/" target="_blank">Interactive Portfolio</a></b><br/>
+      Full showcase of projects, architecture breakdowns, and experiments.
+    </td>
+    <td width="50%">
+      <b>📄 <a href="https://anant-pandey.vercel.app/resume.pdf" target="_blank">Resume / CV</a></b><br/>
+      Direct view and download of my latest technical resume.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>🛠️ <a href="https://github.com/sh4dowkey?tab=repositories" target="_blank">All Repositories</a></b><br/>
+      Source code across Python, Go, C/C++, automation, and backend tools.
+    </td>
+    <td width="50%">
+      <b>💼 <a href="https://www.linkedin.com/in/anant-k-pandey/" target="_blank">LinkedIn</a></b><br/>
+      Experience, certifications, and direct contact.
+    </td>
+  </tr>
+</table>
