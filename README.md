@@ -1,87 +1,73 @@
-<h1 align="left">Hi there 👋, I'm sh4dowkey 👾</h1> 
+<h1 align="left">Hi there 👋, I'm Anant (sh4dowkey) 👨‍💻</h1>
 
 <p align="left">
   <img src="./assets/bg.gif" width="50%" />
 </p>
 
-![Hacker Badge](https://img.shields.io/badge/-H4ck3r%20Mood%20Always-black?style=for-the-badge&logo=ghostery&logoColor=green)
+[![Focus](https://img.shields.io/badge/Focus-AI%2C%20Automation%20%26%20Data%20Engineering-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anant-k-pandey/)
+[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anant-k-pandey/)
 
+---
 
 ### 🧠 About Me
 
+I'm a software developer focused on **Python engineering, data pipelines, automation workflows, and AI/NLP applications**. I enjoy taking open-ended problem statements and building clean, well-tested prototypes from the ground up—from data ingestion and SQL modeling to backend APIs and scripting.
 
-I'm just a guy learning the ways around cybersecurity and coding some projects on the way!
-
-Find me at LinkedIn for more details about who I am 😄
-
----
-
-### ⚒️ Tech Stack & Tools
-<p align="left">
-  <a href="https://www.python.org/doc/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/></a>
-  <a href="https://docs.oracle.com/en/java/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" /></a>
-  <a href="https://go.dev/doc/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="40"/></a>
-  <a href="https://www.gnu.org/software/bash/manual/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40"/></a>
-  <a href="https://en.cppreference.com/w/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" /></a>
-  <a href="https://gcc.gnu.org/onlinedocs/gcc/C-Extensions.html" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/></a>
-  <a href="https://www.linux.org/pages/download/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40"/></a>
-  <a href="https://www.docker.com/docs/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40"/></a>
-  <a href="https://www.vim.org/docs.php" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" width="40"/></a>
-  <a href="https://git-scm.com/doc" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/></a>
-  <a href="https://github.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/></a>
-  <a href="https://dev.mysql.com/doc/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/></a>
-</p>
-
-<p align="left">
-
-[![Nmap](https://img.shields.io/badge/Nmap-5E5C5C?style=for-the-badge&logo=hackthebox&logoColor=white)](https://nmap.org/book/man.html)
-[![Burp Suite](https://img.shields.io/badge/Burp_Suite-FE6F00?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/burp/documentation)
-[![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org/docs/)
-[![GDB](https://img.shields.io/badge/GDB-000000?style=for-the-badge&logo=gnu&logoColor=white)](https://sourceware.org/gdb/current/onlinedocs/gdb/)
-[![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEB?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/tools/)
-[![Metasploit](https://img.shields.io/badge/Metasploit-1D1D1D?style=for-the-badge&logo=metasploit&logoColor=white)](https://docs.rapid7.com/metasploit/)
-[![tmux](https://img.shields.io/badge/Tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)](https://github.com/tmux/tmux/wiki)
-[![tcpdump](https://img.shields.io/badge/TCPDump-000000?style=for-the-badge&logo=linux&logoColor=white)](https://www.tcpdump.org/)
-[![John the Ripper](https://img.shields.io/badge/John_the_Ripper-6A0F49?style=for-the-badge&logo=security&logoColor=white)](https://www.openwall.com/john/)
-[![Radare2](https://img.shields.io/badge/Radare2-25292E?style=for-the-badge&logo=gnubash&logoColor=white)](https://rada.re/n/)
-[![Hydra](https://img.shields.io/badge/Hydra-FF5555?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/vanhauser-thc/thc-hydra)
-[![IDA Free](https://img.shields.io/badge/IDA_Pro_Free-2D2D2D?style=for-the-badge&logoColor=white)](https://hex-rays.com/ida-free/)
-[![Immunity Debugger](https://img.shields.io/badge/Immunity_Debugger-E64A19?style=for-the-badge&logo=windows&logoColor=white)](https://debugger.immunityinc.com/)
-[![Pwntools](https://img.shields.io/badge/Pwntools-FD7E14?style=for-the-badge&logo=python&logoColor=white)](https://docs.pwntools.com/en/stable/)
-[![IDA Free](https://img.shields.io/badge/And_More....-2D2D2D?style=for-the-badge&logoColor=white)]()
-
-</p>
-
+- 🔭 **Currently building:** Data extraction pipelines, NLP utilities, and automated workflow tools
+- 🌱 **Exploring:** LLM integrations, RAG pipelines, FastAPI, and modern data engineering stacks
+- 💬 **Ask me about:** Python, SQL, Go, Linux, web scraping/ETL, and process automation
+- 📫 **More about my background:** Connect with me on [LinkedIn](https://www.linkedin.com/in/anant-k-pandey/)
 
 ---
 
+### ⚒️ Tech Stack & Core Competencies
 
-### 🖥️ My Portfolio
+**Languages & Databases**
+<p align="left">
+  <a href="https://www.python.org/doc/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/></a>
+  <a href="https://dev.mysql.com/doc/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" alt="MySQL"/></a>
+  <a href="https://go.dev/doc/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="40" alt="Go"/></a>
+  <a href="https://docs.oracle.com/en/java/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"/></a>
+  <a href="https://en.cppreference.com/w/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" alt="C++"/></a>
+  <a href="https://gcc.gnu.org/onlinedocs/gcc/C-Extensions.html" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" alt="C"/></a>
+  <a href="https://www.gnu.org/software/bash/manual/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" alt="Bash"/></a>
+</p>
+
+**Web, DevOps & Developer Tools**
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/></a>
+  <a href="https://www.docker.com/docs/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" alt="Docker"/></a>
+  <a href="https://www.linux.org/pages/download/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" alt="Linux"/></a>
+  <a href="https://git-scm.com/doc" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"/></a>
+  <a href="https://github.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"/></a>
+  <a href="https://www.vim.org/docs.php" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" width="40" alt="Vim"/></a>
+</p>
+
+**Domains & Capabilities**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Automation"/>
+  <img src="https://img.shields.io/badge/SQL_%26_Data_Modeling-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Data_Ingestion_%26_ETL-1679A7?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Ingestion"/>
+  <img src="https://img.shields.io/badge/NLP_%26_GenAI_Pipelines-00A67E?style=for-the-badge&logo=openai&logoColor=white" alt="NLP and GenAI"/>
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Web_Scraping_%26_Parsing-FF6F00?style=for-the-badge&logo=gnubash&logoColor=white" alt="Web Scraping"/>
+  <img src="https://img.shields.io/badge/Linux_%26_Shell_Scripting-268BEB?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
+</p>
+
+---
+
+### 🚀 Highlighted Work
+
+- **[word-probability](https://github.com/sh4dowkey/word-probability):** High-speed word frequency and statistical text analysis utility built in Python for NLP and AI preprocessing workflows.
+- **[CLI-Web-Crawler](https://github.com/sh4dowkey/CLI-Web-Crawler):** Automated web data extraction and keyword indexing tool supporting structured exports to `CSV`, `JSON`, and `TXT` for downstream analysis[cite: 1].
+- **[threat-intel-platform](https://github.com/sh4dowkey/threat-intel-platform):** Automated multi-source data collection and aggregation pipeline built in Python[cite: 1].
+
+---
+
+### 🖥️ Portfolio
 
 <a href="https://anantsec.netlify.app">
   <img src="./assets/portfolio.gif" width="30%" />
 </a>
-
-<!--
-
----
-
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sh4dowkey&show_icons=true&theme=dracula&line_height=29" alt="GitHub stats" style="width:45%;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sh4dowkey&layout=compact&theme=dracula&langs_count=4&hide=html,css,javascript" alt="Top Langs" style="width:45%;">
-</p>
-
-
-
-
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sh4dowkey&layout=compact&theme=tokyonight)
-
-
-[GitHub Streak](https://streak-stats.demolab.com?user=sh4dowkey&theme=tokyonight)
--->
