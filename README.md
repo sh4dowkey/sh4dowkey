@@ -79,21 +79,16 @@ Find me on LinkedIn for more details about who I am 😄
 </p>
 
 ---
+
+
 ### 🖥️ Portfolio
 
-<table>anant-pandey.vercel.app
-  <tr>
-    <td width="45%">
-      <a href="https://anant-pandey.vercel.app" target="_blank">
-        <img src="./assets/portfolio-preview.png" width="100%" alt="Portfolio Preview" />
-      </a>
-    </td>
-    <td width="55%">
-      <b>Interactive Developer & Systems Portfolio</b><br/>
-      Built with Next.js — showcasing projects across backend engineering, automation, AI/ML, and infrastructure.<br/><br/>
-      <a href="https://anant-pandey.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Site" />
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://anant-pandey.vercel.app/" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=38BDF8&vCenter=true&width=460&height=32&lines=%24+open+https%3A%2F%2Fanant-pandey.vercel.app%2F;Explore+projects%2C+architecture+%26+builds+-%3E" alt="Portfolio Terminal Link" />
+</a>
+
+<p align="left">
+  <a href="https://anant-pandey.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-anant--pandey.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+  </a>
+</p>
